@@ -335,7 +335,7 @@
       .job { display: block; position: relative; }
       .job .when { display: inline-block; margin-bottom: 0.35rem; }
       .job .lvl { position: absolute; top: 1.6rem; right: 1.6rem; }
-      .job ul { max-width: none; }
+      .job ul { max-width: none; text-align: justify; hyphens: auto; }
       @media (max-width: 760px) { .job .lvl { display: none; } }
 
       /* ---------- Stack ---------- */
@@ -483,8 +483,8 @@
         .stats { grid-template-columns: repeat(2, 1fr); }
         .stack-grid, .ship { grid-template-columns: 1fr; }
       }
-      @media (min-width: 1280px) and (max-width: 1549px) { :root { --wrap: 880px; } }
-      @media (min-width: 1550px) { :root { --wrap: 1060px; } }
+      @media (min-width: 1280px) and (max-width: 1549px) { :root { --wrap: 1020px; } }
+      @media (min-width: 1550px) { :root { --wrap: 1240px; } }
       @media (min-width: 1024px) {
         .wrap { margin-left: max(1.1rem, calc((100vw - 284px - var(--wrap)) / 2)); }
         .nav-inner { margin-left: max(0.9rem, calc((100vw - 284px - var(--wrap)) / 2)); }
