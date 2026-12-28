@@ -479,11 +479,11 @@
       .dock nav.dots button.on::before { background: var(--av-glow); box-shadow: 0 0 8px var(--av-glow); }
       /* desktop: content keeps a dedicated right rail so the panel never covers it */
       @media (min-width: 1024px) and (max-width: 1279px) {
-        :root { --wrap: 660px; }
+        :root { --wrap: min(900px, calc(100vw - 340px)); }
         .stats { grid-template-columns: repeat(2, 1fr); }
         .stack-grid, .ship { grid-template-columns: 1fr; }
       }
-      @media (min-width: 1280px) and (max-width: 1549px) { :root { --wrap: 1020px; } }
+      @media (min-width: 1280px) and (max-width: 1549px) { :root { --wrap: min(1020px, calc(100vw - 340px)); } }
       @media (min-width: 1550px) { :root { --wrap: 1240px; } }
       @media (min-width: 1024px) {
         .wrap { margin-left: max(1.1rem, calc((100vw - 284px - var(--wrap)) / 2)); }
