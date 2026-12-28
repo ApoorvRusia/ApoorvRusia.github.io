@@ -332,9 +332,9 @@
       .job li::marker { color: var(--cyan); }
       .job .lvl { font-family: "IBM Plex Mono", monospace; font-size: 0.7rem; letter-spacing: 0.18em; color: var(--faint); text-transform: uppercase; white-space: nowrap; }
 
-      .job { display: block; }
+      .job { display: block; position: relative; }
       .job .when { display: inline-block; margin-bottom: 0.35rem; }
-      .job .lvl { float: right; }
+      .job .lvl { position: absolute; top: 1.6rem; right: 1.6rem; }
       .job ul { max-width: none; }
       @media (max-width: 760px) { .job .lvl { display: none; } }
 
