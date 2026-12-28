@@ -331,7 +331,12 @@
       .job li { margin: 0.35rem 0; line-height: 1.55; }
       .job li::marker { color: var(--cyan); }
       .job .lvl { font-family: "IBM Plex Mono", monospace; font-size: 0.7rem; letter-spacing: 0.18em; color: var(--faint); text-transform: uppercase; white-space: nowrap; }
-      @media (max-width: 760px) { .job { grid-template-columns: 1fr; gap: 0.4rem; } .job .lvl { display: none; } }
+
+      .job { display: block; }
+      .job .when { display: inline-block; margin-bottom: 0.35rem; }
+      .job .lvl { float: right; }
+      .job ul { max-width: none; }
+      @media (max-width: 760px) { .job .lvl { display: none; } }
 
       /* ---------- Stack ---------- */
       .stack-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
