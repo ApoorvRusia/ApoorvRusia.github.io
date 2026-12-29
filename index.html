@@ -1558,7 +1558,7 @@
     <p>Want to reach out about a role, a project, or a collaboration? Leave your details — I read every message.</p>
     <label>Your name<input name="name" required minlength="2" maxlength="100" autocomplete="name"></label>
     <label>Your email<input name="email" type="email" required maxlength="254" autocomplete="email"></label>
-    <label>Message<textarea name="message" required minlength="10" maxlength="2000" rows="3"></textarea></label>
+    <label>Message<textarea name="message" required minlength="10" maxlength="2000" rows="2"></textarea></label>
     <input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
     <button type="submit" class="cm-send">Send message</button>
     <p class="cm-status" role="status"></p>
@@ -1566,17 +1566,17 @@
   </form>
 </dialog>
 <style>
-.contact-modal{border:1px solid var(--line);border-radius:22px;background:#0a0f1e;color:var(--ink);width:min(420px,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);padding:0}
+.contact-modal{border:1px solid var(--line);border-radius:22px;background:#0a0f1e;color:var(--ink);width:min(380px,calc(100vw - 2rem));max-height:calc(100dvh - 1.5rem);overflow:hidden;padding:0}
 .contact-modal::backdrop{background:rgba(2,4,10,.72);backdrop-filter:blur(6px)}
-.contact-modal form{padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;position:relative}
+.contact-modal form{padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;position:relative}
 .contact-modal h3{font-family:"Bricolage Grotesque",sans-serif;font-size:1.4rem;margin:0}
 .contact-modal h3 em{font-style:normal;color:var(--amber)}
-.contact-modal p{margin:0;color:var(--muted);font-size:.95rem}
+.contact-modal p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.4}
 .contact-modal label{display:flex;flex-direction:column;gap:.35rem;font-size:.85rem;color:var(--muted)}
-.contact-modal input,.contact-modal textarea{background:rgba(148,178,255,.06);border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;color:var(--ink);font:inherit}
+.contact-modal input,.contact-modal textarea{background:rgba(148,178,255,.06);border:1px solid var(--line);border-radius:9px;padding:.45rem .6rem;font-size:.92rem;color:var(--ink);font:inherit}
 .contact-modal input:focus,.contact-modal textarea:focus{outline:2px solid var(--cyan);outline-offset:1px}
 .cm-close{position:absolute;top:.7rem;right:.9rem;background:none;border:none;color:var(--muted);font-size:1.5rem;cursor:pointer}
-.cm-send{background:linear-gradient(90deg,var(--amber),#ffc46b);border:none;border-radius:999px;padding:.65rem;font-weight:700;font-size:1rem;cursor:pointer;color:#1a1206}
+.cm-send{background:linear-gradient(90deg,var(--amber),#ffc46b);border:none;border-radius:999px;padding:.55rem;font-weight:700;font-size:1rem;cursor:pointer;color:#1a1206}
 .cm-send:disabled{opacity:.6}
 .cm-status{min-height:1.2em}
 .cm-alt a{color:var(--cyan)}
