@@ -228,7 +228,7 @@
       .card.hide { opacity: 0; transform: scale(0.96); pointer-events: none; position: absolute; visibility: hidden; }
       .grid { position: relative; }
       /* cover visual first — photo where one exists, designed cover art where it doesn't */
-      .card .art { height: 200px; overflow: hidden; position: relative; display: block; text-decoration: none; flex-shrink: 0; }
+      .card .art { height: 120px; overflow: hidden; position: relative; display: block; text-decoration: none; flex-shrink: 0; }
       .card .art img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease-out); }
       .card:hover .art img { transform: scale(1.06); }
       .card .art .live-hint {
@@ -317,7 +317,7 @@
       .hl-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1.4rem; }
       @media (min-width: 1024px) { .hl-grid { grid-template-columns: repeat(3, 1fr); } }
       @media (max-width: 820px) { .hl-grid { grid-template-columns: 1fr; } }
-      .hl-grid .card .art { height: 148px; }
+      .hl-grid .card .art { height: 110px; }
       .hl-grid .card h3 { font-size: 1.3rem; }
       .st-next { color: #c3cbe4; border-color: rgba(152, 162, 195, 0.5); background: rgba(152, 162, 195, 0.09); }
       .st-next::before { background: var(--amber); box-shadow: 0 0 8px var(--amber); }
