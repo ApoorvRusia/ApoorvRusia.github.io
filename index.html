@@ -349,7 +349,9 @@
       @media (max-width: 760px) { .job .lvl { display: none; } }
 
       /* ---------- Stack ---------- */
-      .stack-grid { display: grid; grid-template-columns: 1fr; gap: 1.1rem; }
+      .stack-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+      .stack-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+      .stack-chips span { font-family: "IBM Plex Mono", monospace; font-size: 0.72rem; letter-spacing: 0.04em; color: var(--ink); border: 1px solid var(--line); background: rgba(148,178,255,0.05); padding: 0.32rem 0.6rem; border-radius: 999px; }
       @media (max-width: 900px) { .stack-grid { grid-template-columns: 1fr; } }
       .stack-col { background: var(--glass); border: 1px solid var(--line); border-radius: 20px; padding: 1.5rem 1.5rem 1.2rem; backdrop-filter: blur(12px); }
       .stack-col h3 { font-family: "IBM Plex Mono", monospace; font-weight: 500; font-size: 0.78rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--amber); margin: 0 0 1.1rem; }
@@ -1199,40 +1201,7 @@
             <h2>The stack</h2>
             <p>Deep GCP expertise, extended into agent-native systems. Everything below is in active use, not résumé garnish.</p>
           </div>
-          <div class="stack-grid">
-            <div class="stack-col rv">
-              <h3>Data Platforms</h3>
-              <ul>
-                <li>BigQuery <small>WAREHOUSE + ML</small></li>
-                <li>Pub/Sub &amp; Composer <small>STREAMING + ORCHESTRATION</small></li>
-                <li>Cloud Run &amp; GCS <small>SERVING + LAKE</small></li>
-                <li>DLP <small>PII GOVERNANCE</small></li>
-                <li>PostgreSQL · Redshift · Athena <small>ALSO FLUENT</small></li>
-              </ul>
-            </div>
-            <div class="stack-col rv" style="--d:.07s">
-              <h3>Engineering</h3>
-              <ul>
-                <li>Python &amp; SQL <small>DAILY DRIVERS</small></li>
-                <li>TypeScript &amp; Node.js <small>ZERO-DEP CLI TOOLS</small></li>
-                <li>GitHub flow <small>DEV → MAIN, QA'D</small></li>
-                <li>Data modeling <small>C360 · RFM · SEGMENTS</small></li>
-                <li>Cost optimization <small>FINOPS INSTINCTS</small></li>
-              </ul>
-            </div>
-            <div class="stack-col rv" style="--d:.14s">
-              <h3>AI Systems</h3>
-              <ul>
-                <li>RAG &amp; GraphRAG <small>RETRIEVAL</small></li>
-                <li>MCP servers <small>TOOLING</small></li>
-                <li>LLM routing <small>300+ MODELS</small></li>
-                <li>Semantic caching <small>SPEED + COST</small></li>
-                <li>Guardrails &amp; evals <small>TRUST LAYER</small></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
+          <div class="stack-grid"><div class="stack-col rv"><h3>Cloud & ETL</h3><div class="stack-chips"><span>GCP</span><span>BigQuery</span><span>Dataflow</span><span>Pub/Sub</span><span>Cloud Functions</span><span>Dataproc</span><span>Dataform</span><span>Composer</span><span>Vertex AI</span><span>Cloud Run</span><span>GCS</span><span>DLP</span><span>AWS</span><span>Glue</span><span>S3</span><span>Athena</span><span>Redshift</span><span>Step Functions</span><span>DMS</span><span>Lambda</span><span>EC2</span><span>KMS</span><span>SNS</span><span>SQS</span><span>dbt</span><span>Dataiku</span></div></div><div class="stack-col rv"><h3>Data Warehouse</h3><div class="stack-chips"><span>BigQuery</span><span>Redshift</span><span>BigTable</span><span>DynamoDB</span><span>Athena</span><span>MS SQL</span><span>PostgreSQL</span></div></div><div class="stack-col rv"><h3>Dashboards</h3><div class="stack-chips"><span>Tableau</span><span>Power BI</span><span>Looker</span><span>Dashboard Design</span></div></div><div class="stack-col rv"><h3>Technologies</h3><div class="stack-chips"><span>Python</span><span>PySpark</span><span>SQL</span><span>CI/CD</span><span>Airflow</span><span>Data Modeling</span><span>Data Governance</span><span>RESTful APIs</span><span>Git/GitHub</span><span>Jira</span><span>Docker</span><span>TypeScript</span><span>Node.js</span><span>Cost Optimization</span></div></div><div class="stack-col rv"><h3>GenAI & LLMs</h3><div class="stack-chips"><span>LangChain</span><span>Google ADK</span><span>HuggingFace</span><span>FastAPI</span><span>Gemini</span><span>Vertex AI</span><span>RAG</span><span>GraphRAG</span><span>MCP Servers</span><span>LLM Routing</span><span>Semantic Caching</span><span>Guardrails & Evals</span><span>Skill Creation</span><span>Agentic Architecture</span><span>AI Ontology</span></div></div><div class="stack-col rv"><h3>From My Builds</h3><div class="stack-chips"><span>Android</span><span>Kotlin</span><span>On-Device AI</span><span>Gemma</span><span>Agent Harness</span><span>Tool Calling</span><span>GitHub Actions</span><span>GitHub Pages</span><span>SQLite</span><span>Tailscale</span></div></div></div></div></section>
 
       
 
