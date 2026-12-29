@@ -397,7 +397,7 @@
       /* ---------- Avatar companion panel ---------- */
       .dock {
         position: fixed; right: 1.1rem; top: 50%; transform: translateY(-50%); z-index: 60;
-        width: 248px; --av-glow: var(--amber);
+        width: 196px; --av-glow: var(--amber);
       }
       .dock .panel {
         background: rgba(7, 11, 22, 0.8); border: 1px solid var(--line); border-radius: 22px;
@@ -486,15 +486,15 @@
       .dock nav.dots button.on::before { background: var(--av-glow); box-shadow: 0 0 8px var(--av-glow); }
       /* desktop: content keeps a dedicated right rail so the panel never covers it */
       @media (min-width: 1024px) and (max-width: 1279px) {
-        :root { --wrap: min(900px, calc(100vw - 340px)); }
+        :root { --wrap: min(900px, calc(100vw - 288px)); }
         .stats { grid-template-columns: repeat(2, 1fr); }
         .stack-grid, .ship { grid-template-columns: 1fr; }
       }
-      @media (min-width: 1280px) and (max-width: 1549px) { :root { --wrap: min(1020px, calc(100vw - 340px)); } }
+      @media (min-width: 1280px) and (max-width: 1549px) { :root { --wrap: min(1020px, calc(100vw - 288px)); } }
       @media (min-width: 1550px) { :root { --wrap: 1240px; } }
       @media (min-width: 1024px) {
-        .wrap { margin-left: max(1.1rem, calc((100vw - 284px - var(--wrap)) / 2)); }
-        .nav-inner { margin-left: max(0.9rem, calc((100vw - 284px - var(--wrap)) / 2)); }
+        .wrap { margin-left: max(1.1rem, calc((100vw - 232px - var(--wrap)) / 2)); }
+        .nav-inner { margin-left: max(0.9rem, calc((100vw - 232px - var(--wrap)) / 2)); }
       }
       /* short desktop windows: shrink the portrait so the panel always fits */
       @media (min-width: 1024px) and (max-height: 680px) {
